@@ -1,0 +1,7 @@
+PASSO A PASSO
+1. Supabase: crie o projeto, guarde a senha, abra o SQL Editor e rode o arquivo nodejs-api-tarefas/schema.sql
+2. Abra nodejs-api-tarefas/.env e preencha DB_USER, DB_PASSWORD e DB_HOST (veja os comentarios no arquivo)
+3. Terminal, dentro de nodejs-api-tarefas:  npm install   e depois   node index.js
+4. Teste no Postman: GET http://localhost:3000/tarefas
+5. Abra todo-html/index.html no navegador (duplo clique)
+6. Grave o video: criar, editar e deletar tarefa
